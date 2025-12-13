@@ -1,0 +1,155 @@
+/* Normalize */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css");
+
+/* Global styles */
+body {
+    background: linear-gradient(180deg, #abfff8 0%, #8a39a1 100%);
+    /* fallback */
+    background-color: #abfff8;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background: rgba(128, 0, 128, 0.4); /* purple 40% opacity */
+    text-align: center;
+    padding: 60px;
+}
+
+header h1 {
+    color: #723999; /* medium purple */
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: bold;
+    font-size: 3rem;
+    margin: 0;
+}
+
+/* Decorative underline under header text */
+header h1::after {
+    content: "";
+    display: block;
+    width: 140px;
+    height: 4px;
+    background: #abfff8;
+    margin: 12px auto 0;
+    border-radius: 2px;
+}
+
+/* Navigation */
+nav {
+    background: rgba(128, 0, 128, 0.2); /* purple 20% opacity */
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: #4b0082;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+nav a:visited {
+    color: #844ca8; /* light purple */
+}
+
+nav a:hover {
+    color: #abfff8; /* light teal */
+    text-decoration: underline;
+}
+
+/* Global link colors (also apply to non-nav links) */
+a:visited {
+    color: #abfff8;
+}
+
+a:hover {
+    color: #be37d0;
+}
+
+/* Main sections */
+main {
+    text-align: center;
+    padding: 60px;
+    background: rgba(128, 0, 128, 0.30);
+    color: #2e004f; /* dark purple */
+}
+
+/* Center site content (except header) at 80% width */
+nav,
+main,
+footer {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* Section grid for non-gallery sections */
+section:not(.gallery) {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    justify-items: center;
+    padding: 0 50px;
+    box-sizing: border-box;
+}
+
+section:not(.gallery) img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Gallery: use grid where items are centered horizontally and vertically */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 0 50px;
+    box-sizing: border-box;
+    justify-items: center; /* center images horizontally in their cells */
+    align-items: center;   /* center content vertically within row */
+}
+
+.gallery img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Image border: apply to all images site-wide */
+img {
+    border: 4px solid #abfff8;
+    box-sizing: border-box;
+}
+
+/* Contact list */
+ul {
+    list-style: none;
+    padding: 0;
+    font-size: 1.3rem;
+    a{
+        color: #abfff8;
+    }
+}
+
+ul li {
+    margin: 20px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #9deaff;
+    background: rgba(128, 0, 128, 0.2); /* purple 20% opacity */
+}
